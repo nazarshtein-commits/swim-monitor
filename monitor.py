@@ -2,8 +2,8 @@ import os
 import requests
 
 # Налаштування діапазону посилань
-START_ID = 3100
-END_ID = 3300
+START_ID = 3050
+END_ID = 3400
 
 # Автоматичне створення списку
 SITES_TO_CHECK = [
